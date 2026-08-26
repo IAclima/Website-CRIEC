@@ -4,6 +4,7 @@ import { PublicationsPage } from "@/pages/PublicationsPage"
 import { EventPage } from "@/pages/EventPage"
 import { LegalPage } from "@/pages/LegalPage"
 import { NotFoundPage } from "@/pages/404Page"
+import DashboardPage from "@/pages/dashboard"
 
 export const publicRoutes = [
 	// Home
@@ -122,5 +123,9 @@ export const publicRoutes = [
 				description: "Página não encontrada.",
 			},
 		},
+	},
+	{
+		path:'dashboard',
+		element: <DashboardPage />,
 	},
 ]
